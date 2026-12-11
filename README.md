@@ -1,5 +1,9 @@
 # Taskly — task manager
 
+<img src="docs/flyer.png" alt="taskly flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/taskly/releases/latest)**
+
 A Flutter (Material 3) task manager with an indigo/violet identity.
 
 ## Features
